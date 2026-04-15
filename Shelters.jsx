@@ -1,0 +1,1 @@
+export { Shelters as default } from './OtherPages';

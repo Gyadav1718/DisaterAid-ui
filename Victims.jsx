@@ -1,0 +1,1 @@
+export { Victims as default } from './OtherPages';
